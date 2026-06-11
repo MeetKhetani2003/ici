@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1A1A1A;
+  --color-paper: #FFFFFF;
+  --color-mist: #F5F7FA;
+  --color-navy: #0B3D91;
+  --color-navy-700: #0a3480;
+  --color-blue: #1565C0;
+  --color-amber: #FF9800;
+  --color-amber-600: #f28800;
+  --color-slate-500: #667285;
+  --color-slate-600: #4b5567;
+  --color-slate-300: #d6dde6;
+  --color-slate-200: #e6eaf0;
+
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+
+  --shadow-soft: 0 8px 32px rgba(11, 61, 145, 0.09);
+  --shadow-lift: 0 22px 60px rgba(11, 61, 145, 0.14);
+  --shadow-ember: 0 14px 40px rgba(255, 152, 0, 0.21);
+}
+
+* {
+  font-variant-ligatures: common-ligatures;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, .display {
+  font-family: var(--font-display);
+  letter-spacing: -0.018em;
+  font-weight: 600;
+}
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
